@@ -1,7 +1,7 @@
 import { NgModule } from '@angular/core';
 import { RouterModule, Routes } from '@angular/router';
 import { CoursesComponent } from './catalog/catalog.component';
-import { RegisterComponent } from './users/sign-in.component';
+import { RegisterComponent } from './users/register.componet';
 import { SignInComponent } from './users/sign-in.component';
 
 const routes: Routes = [
